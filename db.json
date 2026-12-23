@@ -1,0 +1,61 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Анна Смирнова",
+      "grade": 87,
+      "group": "ИВТ-101",
+      "enrollmentData": "2024-09-01",
+      "status": "active",
+      "expelledReason": ""
+    },
+    {
+      "id": 2,
+      "name": "Игорь Петров",
+      "grade": 72,
+      "group": "ИВТ-101",
+      "enrollmentData": "2023-09-01",
+      "status": "leave",
+      "expelledReason": "",
+      "leaveEndDate": "2025-01-15"
+    },
+    {
+      "name": "fvf",
+      "grade": 89,
+      "group": "ПИ-201",
+      "enrollmentData": "2026-12-02",
+      "status": "active",
+      "expelledReason": "",
+      "id": 7,
+      "leaveEndDate": ""
+    },
+    {
+      "name": "rkklfe",
+      "grade": 45,
+      "group": "ИВТ-102",
+      "enrollmentData": "2026-11-18",
+      "status": "leave",
+      "expelledReason": "",
+      "leaveEndDate": "2026-12-24",
+      "id": 8
+    },
+    {
+      "name": "Алина",
+      "grade": 100,
+      "group": "ИВТ-101",
+      "enrollmentData": "2026-10-06",
+      "status": "active",
+      "expelledReason": "",
+      "leaveEndDate": "",
+      "id": 9
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "teacher",
+      "password": "12345",
+      "name": "Преподаватель"
+    }
+  ]
+}
